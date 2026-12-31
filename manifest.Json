@@ -1,0 +1,17 @@
+{
+  "name": "Can Carnage VR",
+  "short_name": "Can Carnage",
+  "description": "A VR arm-swinging monster soda can game.",
+  "start_url": "/can-carnage-vr/",
+  "scope": "/can-carnage-vr/",
+  "display": "fullscreen",
+  "background_color": "#0c0620",
+  "theme_color": "#ff2e4d",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/686/686589.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
