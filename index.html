@@ -297,3 +297,4 @@ const cv=R.domElement;cv.addEventListener('pointerdown',e=>{if(e.pointerType!='m
 cv.addEventListener('pointermove',e=>{const l=looks[e.pointerId];if(!l||!flat)return;yaw-=(e.clientX-l[0])*.008;pitch=T.MathUtils.clamp(pitch-(e.clientY-l[1])*.008,-1.2,1.2);looks[e.pointerId]=[e.clientX,e.clientY]});
 cv.onpointerup=cv.onpointercancel=e=>delete looks[e.pointerId];
 </script></body></html>
+<link rel="manifest" href="manifest.json">
